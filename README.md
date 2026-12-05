@@ -34,4 +34,4 @@ Ready to fix your GPU driver crashes? Head over to the releases page to download
 2. Extract the downloaded archive.
 3. Run the application with administrative privileges.
 4. Apply the fix and restart your computer for the changes to take effect.
-                 
+                  
